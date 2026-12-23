@@ -2,6 +2,8 @@
 SPDX-FileCopyrightText: 2024 shadPS4 Emulator Project
 SPDX-License-Identifier: GPL-2.0-or-later
 -->
+**This fork adds DLSS Frame Generation for RTX 40/50 cards on Windows as an add-on: see [dlss_bridge](dlss_bridge/README.md).** The emulator source is unchanged.
+
 Discord server for talking about forks. https://discord.gg/jgpqB7gUxG 
 
 NEW GUI reworked + Cinema mode (netflix style) BigPicture and Gamehub modes if the QT gui is not of your liking
